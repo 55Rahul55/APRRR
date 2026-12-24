@@ -1,0 +1,254 @@
+﻿
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+	"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+	<title> :: Inauguration :: </title>
+	<script type="text/javascript" src="jquery-1.3.2.js"></script>
+	<script src="jquery.easing.1.3.js" type="text/javascript"></script>  
+
+
+	<script type="text/javascript">
+		$(document).ready(function() {
+		
+			$curtainopen = false;
+		
+			$(".rope").click(function(){
+				$(this).blur();
+				if ($curtainopen == false){ 
+					$(this).stop().animate({top: '0px' }, {queue:false, duration:1350, easing:'easeOutBounce'}); 
+					$(".leftcurtain").stop().animate({width:'60px'}, 2000 );
+					$(".rightcurtain").stop().animate({width:'60px'},2000 );
+					$('#suswagatham').css({'display':'none'});
+					$curtainopen = true;
+				}else{
+					$(this).stop().animate({top: '-40px' }, {queue:false, duration:350, easing:'easeOutBounce'}); 
+					$(".leftcurtain").stop().animate({width:'50%'}, 2000 );
+					$(".rightcurtain").stop().animate({width:'51%'}, 2000 );
+					$('#suswagatham').css({'display':'block'});
+					$curtainopen = false;
+				}
+				return false;
+			});
+			
+		});	
+	</script>
+    
+    <script type="text/javascript">
+		$(document).ready(function() {
+		var audioElement = document.createElement('audio');
+			$curtainopen = false;
+			$curtainopen = false;
+		
+			$(".rope").click(function(){
+				 $(".welcomeimg").fadeToggle('slow');
+				var isOpera = !!window.opera || navigator.userAgent.indexOf(' OPR/') >= 0;
+				// Opera 8.0+ (UA detection to detect Blink/v8-powered Opera)
+				var isFirefox = typeof InstallTrigger !== 'undefined';   // Firefox 1.0+
+				var isSafari = Object.prototype.toString.call(window.HTMLElement).indexOf('Constructor') > 0;
+				    // At least Safari 3+: "[object HTMLElementConstructor]"
+				var isChrome = !!window.chrome && !isOpera;              // Chrome 1+
+				var isIE = /*@cc_on!@*/false || !!document.documentMode;   // At least IE6
+				
+				if(isIE){
+					
+				}else{
+					audioElement.setAttribute('src', 'images/NFSA1.mp3');
+			        audioElement.setAttribute('autoplay', 'autoplay');
+			        audioElement.setAttribute('loop', 'loop');
+			        //audioElement.load()
+					// audioElement.play();
+				}
+				$(this).blur();
+				if ($curtainopen == false){ 
+				if(isIE){
+						
+					}else{
+						 audioElement.play();
+					}
+
+					$(this).stop().animate({top: '0px' }, {queue:false, duration:1350, easing:'easeOutBounce'}); 
+					$(".leftcurtain").stop().animate({width:'60px'}, 2000 );
+					$(".rightcurtain").stop().animate({width:'60px'},2000 );
+					$curtainopen = true;
+				}else{
+					if(isIE){
+						
+					}else{
+						audioElement.pause();
+					}
+					$(this).stop().animate({top: '-40px' }, {queue:false, duration:350, easing:'easeOutBounce'}); 
+					$(".leftcurtain").stop().animate({width:'50%'}, 2000 );
+					$(".rightcurtain").stop().animate({width:'51%'}, 2000 );
+					$curtainopen = false;
+				}
+				return false;
+			});
+			
+		});	
+        </script>
+
+
+	<style type="text/css">
+	    
+	    body {
+	    	text-align: center;
+	    	background: #4f3722 url('images/darkcurtain.png') repeat-x;
+			margin:0;
+	    	padding:0;
+			height:780px;
+	    }
+	    img{
+			border: none;
+			
+			
+		}
+		 .img{
+			border: 1px solid #fff;
+			
+		}
+	    .leftcurtain{
+			width: 50%;
+			height: 740px;
+			top: 0px;
+			left: 0px;
+			position: absolute;
+			z-index: 2;
+			
+		}
+		 .rightcurtain{
+			width: 51%;
+			height: 740px;
+			right: 0px;
+			top: 0px;
+			position: absolute;
+			z-index: 3;
+		}
+		.rightcurtain img, .leftcurtain img{
+			width: 100%;
+			height: 100%;
+		}
+		.logo{
+			margin: 0px auto;
+			margin-top: 150px;
+		}
+		.rope{
+			position: absolute;
+			top: -40px;
+			left: 85%;
+			z-index: 4;
+		}
+		.welcomeimg{
+			position: absolute;
+			top: 30%;
+			left: 35%;
+			z-index: 4;
+		}
+	
+
+		.imgbg { background-color:#FFFFFF ; color:#FF0000; font-size:10px; font-family:arial; text-align:center; font-weight:bold;padding:5px;line-height:15px; height:80px;}
+	   #text{color:#fff;font-size:13px;font-family:verdana;font-weight:bold;text-align:center;}
+	   a{color:#00CC00;font-family:Verdana, Arial, Helvetica, sans-serif;text-decoration:none;}
+.launchbtn
+{
+	
+    padding: 14px;
+    margin-top: 10px;
+    display: inline-block;
+  
+    font-weight: bold;
+    width: 150px;
+    border-radius: 30px;
+    text-transform: uppercase;
+	background: #a10a00;
+	color: #fff;
+	border: 2px solid #fff;
+}
+.launchbtn:hover
+{
+	background: #6b150f;
+	
+}
+	</style>
+    
+   
+	<script src="jquery.snow.js"></script>
+	<script>
+		$(document).ready( function(){
+			$.fn.snow();			
+		});			
+	</script>
+</head>
+
+<body align="center">
+<div class="leftcurtain"><img src="images/frontcurtain.png"/></div>
+	<div class="rightcurtain"><img  src="images/frontcurtain.png"/></div>
+
+	<a class="rope" href="#">
+		<img src="images/rope.png"/>
+	</a>
+     <div   class="welcomeimg"><img id="suswagatham" src="images/suswagatham.png" border="0"  style="display:block;"/>
+         
+		</div>
+
+<table width="80%" border="0" cellspacing="0" cellpadding="0" align="center">
+      <tr>
+        <td width="20%" align="center" valign="top" style="padding-top:15px;">
+        
+        <table width="135" border="0" cellspacing="0" cellpadding="0" align="center">
+          <tr>
+            <td align="center">
+              <img src="images/cm.png" class="img" style="border: none;" /></td>
+          </tr>
+<!--
+          <tr>
+           <td class="imgbg" style="font-size:12px;"> <span style="font-size:12px;"> Sri YS Jagan Mohan Reddy,</span>,<br />
+              Hon'ble Chief Minister,<br />Govt. of Andhra Pradesh</td>
+          </tr>
+-->
+        </table>
+        
+        
+        </td>
+        <td align="center" valign="top"><table width="60%" border="0" cellspacing="0" cellpadding="0" align="center" valign="top">
+          <tr>
+            <td align="left" valign="top"><img src="images/lamps-hanging.gif" /></td>
+            <td align="right" valign="top"><img src="images/lamps-hanging.gif" width="50px" height="220px" /></td>
+            <td align="center" valign="top"><img src="images/namaste.png" /></td>
+            <td align="left" valign="top"><img src="images/lamps-hanging.gif" width="50px" height="220px" /></td>
+            <td align="right"><img src="images/lamps-hanging.gif" /></td>
+          </tr>
+        </table></td>
+        <td width="20%" align="center" valign="top" style="padding-top:15px;">
+        	 <table width="135" border="0" cellspacing="0" cellpadding="0" align="center">
+          <tr>
+            <td align="center">
+            <img src="images/minister.png" class="img"  style="border: none;"/></td>
+          </tr>
+<!--
+          <tr>
+            <td class="imgbg" style="font-size:11px;"> <span style="font-size:12px;"> Sri Kurasala Kannababu,</span><br />
+              Hon'ble Minister<br /> Govt. Of Andhra Pradesh </td>
+          </tr>
+-->
+        </table>
+        </td>
+      </tr>
+      <tr>
+        <td colspan="3">
+        
+        <table cellpadding="0" cellspacing="0" border="0" align="center" style="margin-top:-85px;">
+          <tr>
+            <td align="center" valign="middle" style="padding-top:0px;"><img src="images/text_image.png" border="0" />
+		<br>	<a href="https://elarrm.ap.gov.in/APRR/Views/Home.aspx" class="launchbtn">Launch</a>
+			</td>
+          </tr>
+        </table>
+        
+        </td>
+      </tr>
+    </table>
+
+</body>
+</html>

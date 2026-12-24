@@ -1,0 +1,111 @@
+body {
+  margin:0px; padding:0px; font-family:Verdana, Arial, Helvetica, sans-serif; font-size:11px; background-repeat:no-repeat; background-position:top; line-height:14px;
+}
+ul, li {
+	
+	padding:0px;
+	}
+INPUT {
+	BORDER-RIGHT: #747474 1px solid; BORDER-TOP: #747474 1px solid; FONT: 1em Arial, Helvetica, sans-serif; BORDER-LEFT: #747474 1px solid; BORDER-BOTTOM: #747474 1px solid; background-image:url(/TMS/images/text-bg.jpg); background-repeat:repeat-x; color:#333333; font-family:Verdana, Arial, Helvetica, sans-serif; font-size:10px; padding:2px; vertical-align:middle;
+}
+SELECT {
+	BORDER-RIGHT: #747474 1px solid; BORDER-TOP: #747474 1px solid; FONT: 1em Arial, Helvetica, sans-serif; BORDER-LEFT: #747474 1px solid; BORDER-BOTTOM: #747474 1px solid; background-image:url(/TMS/images/text-bg.jpg); background-repeat:repeat-x; color:#333333; font-family:Verdana, Arial, Helvetica, sans-serif; font-size:10px; padding:2px; vertical-align:middle;
+}
+TEXTAREA {
+	BORDER-RIGHT: #747474 1px solid; BORDER-TOP: #747474 1px solid; FONT: 1em Arial, Helvetica, sans-serif; BORDER-LEFT: #747474 1px solid; BORDER-BOTTOM: #747474 1px solid; background-image:url(/TMS/images/text-bg.jpg); background-repeat:repeat-x; color:#333333; font-family:Verdana, Arial, Helvetica, sans-serif; font-size:10px; padding:2px; vertical-align:middle;
+}
+.hd-bg {
+		background-image:url(/TMS/images/HD-BG.jpg); background-repeat:no-repeat; background-position:top; width:1002px; height:74px;
+}
+.tab-bg {
+		background-image:url(/TMS/images/Tab-bg.jpg); background-repeat:repeat-x; background-position:top; width:1002px; height:41px;
+}
+.bd-bg {
+		background-color:#f1f6fa; border:5px #3c7abd solid; height:436px; padding:10px; text-align:left; vertical-align:top;
+}
+.ft-bg {
+		background-color:#3c7abd; height:30px; border-top:1px #FFF solid; font-family:Verdana, Geneva, sans-serif; font-size:12px; color:#FFF; font-weight:bold; padding-right:10px;
+}
+.hd-txt {
+		font-family:Verdana, Geneva, sans-serif; font-size:14px; color:#d65e16; font-weight:bold; height:20px; text-align:left; vertical-align:top;
+}
+
+
+.top-lnk {
+	 
+	 font-family:Verdana, Geneva, sans-serif; font-size:11px; color:#1e5e9e; font-weight:bold; text-decoration:none;
+}
+a.top-lnk:visited {
+		font-family:Verdana, Geneva, sans-serif; font-size:11px; color:#1e5e9e; font-weight:bold; text-decoration:none;
+}
+a.top-lnk:hover {
+		font-family:Verdana, Geneva, sans-serif; font-size:11px; color:#437fb9; font-weight:bold; text-decoration:underline;
+}
+a.top-lnk:active {
+		font-family:Verdana, Geneva, sans-serif; font-size:11px; color:#1e5e9e; font-weight:bold; text-decoration:none;
+}
+
+
+/* Form Starts */
+
+.formbg1 {
+	background-color:#dedddd; padding-left:6px; text-align:left; vertical-align:middle; font-size:11px;  font-weight:normal; height:18px; color:#000000; padding-right:5px; width:120px;
+}
+.formbg2 {
+	background-color:#f4f4f4;  padding-left:6px;  border-bottom:1px #b0b0b0 solid; text-align:left; vertical-align:middle; font-size:10px;  font-weight:300; padding-top:3px; padding-bottom:3px; height:18px; padding-right:5px; width:110px;
+}
+
+.formbg9 {
+	background-color:#f4f4f4;  padding-left:6px;  border-bottom:1px #b0b0b0 solid; text-align:left; vertical-align:middle; font-size:10px;  font-weight:300; padding-top:3px; padding-bottom:3px; height:18px; padding-right:5px; 
+}
+.formminihd {
+	background-color:#9dbee0; padding-left:6px; text-align:left; vertical-align:middle; font-size:11px;  font-weight:700; height:23px; color:#072c52;
+}
+/* Form Ends */
+
+
+.foot-txt {
+	color:#454a00; font-family:Verdana, Arial, Helvetica, sans-serif; font-size:11px; font-weight:bold; line-height:18px; background-color:#b8c507;
+}
+
+
+
+/* GRID Starts */
+
+.gridbg1 {
+	background-color:#f4f4f4; text-align:center;  border-bottom:1px #b0b0b0 solid;  border-left:1px #b0b0b0 solid; vertical-align:middle; font-size:10px;  font-weight:400; height:20px; padding-left:5px; padding-right:5px; padding:4px;
+}
+.gridbg3 {
+	background-color:#f4f4f4; border-bottom:1px #797979 solid;  border-left:1px #797979 solid; vertical-align:middle; font-size:10px;  font-weight:400; height:20px; padding-left:5px; padding-right:5px; padding:4px; text-align:left;
+}
+.gridbg4 {
+	background-color:#d6d6d6; border-bottom:1px #797979 solid;  border-left:1px #797979 solid; vertical-align:middle; font-size:10px;  font-weight:400; height:20px; padding-left:5px; padding-right:5px; padding:4px; text-align:left;
+}
+
+.gridbg_new {
+	background-color:#dadada; text-align:left;  border-bottom:1px #b0b0b0 solid;  border-left:1px #b0b0b0 solid; vertical-align:left; font-size:10px;  font-weight:400; height:20px; padding-left:5px; padding-right:5px; padding:4px;
+}
+
+.gridbg2 {
+	background-color:#eae9e9; text-align:center;  border-bottom:1px #b0b0b0 solid;  border-left:1px #b0b0b0 solid; vertical-align:middle; font-size:10px;  font-weight:400; height:20px; padding-left:5px; padding-right:5px;
+}
+.gridhdbg {
+	background-color:#9dbee0; text-align:center;  border-bottom:1px #b0b0b0 solid;  border-left:1px #575757 solid; vertical-align:middle; font-size:10px;  font-weight:bold; height:20px; padding-left:5px; padding-right:5px; color:#072c52;
+}
+.gridtb {
+	border-left:1px #b0b0b0 solid; border-top:1px #b0b0b0 solid;
+}
+
+.gridbgleft {
+	background-color:#f4f4f4; text-align:left;  border-bottom:1px #b0b0b0 solid;  border-left:1px #b0b0b0 solid; vertical-align:middle; font-size:10px;  font-weight:400; height:20px; padding-left:5px; padding-right:5px; padding:4px;
+}
+
+/* GRID Ends */
+
+
+
+.btn {
+	background-image:url('/TMS/images/btn-bg.gif'); 
+background-repeat:repeat-x; font-size:11px; color:#FFF; font-weight:bold; padding-left:5px; padding-right:5px;
+    height: 23px;
+}

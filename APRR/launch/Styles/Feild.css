@@ -1,0 +1,59 @@
+<!-- left Navigation  -->
+
+.arrowlistmenu{
+ /*width of accordion menu*/
+}
+
+.arrowlistmenu .menuheader{ /*CSS class for menu headers in general (expanding or not!)*/
+font: bold 11px Verdana;
+color: #0275a6;
+margin-bottom: 10px; /*bottom spacing between header and rest of content*/
+background: url(/NREDCAP/images/titlebar.gif) repeat-x center left; background-repeat:no-repeat; height:27px;
+padding-top:12px; /*header text is indented 10px*/
+cursor: hand;
+padding-left:28px;
+cursor: pointer;
+}
+
+.arrowlistmenu .openheader{ /*CSS class to apply to expandable header when it's expanded*/
+background-image:url(/NREDCAP/images/titlebar-active.gif); background-repeat:no-repeat; height:27px;
+padding-left:28px;
+padding-top:12px;
+color:#c65611;
+}
+
+.arrowlistmenu ul{ /*CSS for UL of each sub menu*/
+list-style-type: none;
+margin: 0;
+padding: 0;
+margin-bottom: 8px; /*bottom spacing between each UL and rest of content*/
+}
+
+.arrowlistmenu ul li{
+padding-bottom: 2px; /*bottom spacing between menu items*/
+}
+
+.arrowlistmenu ul li a{
+color: #006bef; font-family:Verdana, Geneva, sans-serif;
+ /*custom bullet list image*/
+display: block;
+padding:0px 0px 0px 5px;
+margin:0px 0px 0px 25px;
+text-decoration: none;
+line-height:20px;
+vertical-align:middle;
+font-weight: normal;
+border-bottom: 1px solid #dadada;
+list-style-image:url(/DeptPortal/images-new/BL-DOT.gif);
+font-size:11px;
+}
+
+.arrowlistmenu ul li a:visited{
+color: #006bef;
+}
+
+.arrowlistmenu ul li a:hover{ /*hover state CSS*/
+color: #ff9900;
+background-color:#FFFFFF;
+}
+<!-- Left Navigation  -->
